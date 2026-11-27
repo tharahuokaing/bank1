@@ -215,7 +215,7 @@
                 <div class="dashboard-card">
                     <a href="https://tharahuokaing.github.io/total_account1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="total_account.jpg" alt="Accounts Icon" class="card-icon" style="width:150px; height:150px;">
-                        <h3 id="accountCount">$9,000,000.00</h3>
+                        <h3 id="accountCount">$10,000,000.00</h3>
                         <p>Total Accounts</p>
                         <span class="card-link">View Details</span>
                     </a>
@@ -225,7 +225,7 @@
                 <div class="dashboard-card">
                     <a href="https://tharahuokaing.github.io/deposit1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="total_deposit.jpg" alt="Deposits Icon" class="card-icon" style="width:150px; height:150px;">
-                        <h3 id="depositTotal">$40,000,000.00</h3>
+                        <h3 id="depositTotal">$45,000,000.00</h3>
                         <p>Total Deposits</p>
                         <span class="card-link">View Details</span>
                     </a>
