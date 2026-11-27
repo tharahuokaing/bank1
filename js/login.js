@@ -192,8 +192,8 @@
     function initializeDashboardData() {
         log("Dashboard active. Injecting financial records...");
         if (document.getElementById("accountCount")) {
-            document.getElementById("accountCount").textContent = "$9,000,000.00";
-            document.getElementById("depositTotal").textContent = "$40,000,000.00";
+            document.getElementById("accountCount").textContent = "$10,000,000.00";
+            document.getElementById("depositTotal").textContent = "$45,000,000.00";
             document.getElementById("txCount").textContent = "$10,000,000.00";
         }
     }
