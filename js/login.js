@@ -213,7 +213,7 @@
                 
                 <!-- Card 1: Total Accounts -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/total_account1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_total_account1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="total_account.jpg" alt="Accounts Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3 id="accountCount">$10,000,000.00</h3>
                         <p>Total Accounts</p>
@@ -223,7 +223,7 @@
 
                 <!-- Card 2: Total Deposits -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/deposit1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_deposit1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="total_deposit.jpg" alt="Deposits Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3 id="depositTotal">$45,000,000.00</h3>
                         <p>Total Deposits</p>
@@ -233,7 +233,7 @@
 
                 <!-- Card 3: Transaction Volumes -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/transaction1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_transaction1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="transaction_volumn.jpg" alt="Transactions Icon" class="card-icon" style="width:150px; height:150px;">
                         <h3 id="txCount">$10,000,000.00</h3>
                         <p>Transactions Processed</p>
@@ -253,7 +253,7 @@
 
                 <!-- Card 5: Legend Cinema Portal -->
                 <div class="dashboard-card">
-                    <a href="https://tharahuokaing.github.io/cinema1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
+                    <a href="https://tharahuokaing.github.io/bank_cinema1/" style="text-decoration: none; color: inherit; display: block; height: 100%; width: 100%;">
                         <img src="cinema.jpg" alt="Cinema Icon" class="card-icon" style="width:150px; height:150px; object-fit: cover; border-radius: 50%;">
                         <h3>Cinema</h3>
                         <p>Legend Booking & Pay</p>
